@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Carlos Administrador",
+    "correo": "admin@pcstore.com",
+    "password": "Admin123!",
+    "rol": "admin"
+  },
+  {
+    "id": 2,
+    "nombre": "Ana Vendedora",
+    "correo": "ana@pcstore.com",
+    "password": "Venta2026*",
+    "rol": "vendedor"
+  },
+  {
+    "id": 3,
+    "nombre": "Juan Cliente",
+    "correo": "juan@correo.com",
+    "password": "User5678#",
+    "rol": "cliente"
+  }
+]
